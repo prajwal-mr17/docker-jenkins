@@ -17,7 +17,7 @@ pipeline {
 
         stage('2. Application Build Test') {
             steps {
-                bat bat '"C:\\Users\\Prajwal M R\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" app.py'
+                bat '"C:\\Users\\Prajwal M R\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" app.py'
             }
         }
 
@@ -36,7 +36,11 @@ pipeline {
 
     post {
         success {
-            echo "Pipeline succeeded! Docker image pushed successfully."
+            echo 'Pipeline succeeded! Docker image pushed successfully.'
+        }
+
+        failure {
+            echo 'Pipeline failed. Check Console Output.'
         }
     }
 }
