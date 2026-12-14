@@ -17,7 +17,7 @@ pipeline {
 
         stage('2. Application Build Test') {
             steps {
-                bat '"C:\\Users\\student\\AppData\\Local\\Programs\\Python\\Python311\\python.exe" app.py'
+                bat bat '"C:\\Users\\Prajwal M R\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" app.py'
             }
         }
 
